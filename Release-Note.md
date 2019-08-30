@@ -1,5 +1,3 @@
-[[_TOC_]]
-
 # Version 1.4.0
 |Release Number|Release Date|Git Tag|
 |-|-|-|
