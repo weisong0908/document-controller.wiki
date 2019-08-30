@@ -103,7 +103,7 @@ Uploading document does the following tasks:
 5. Copy the editable version of the document from working folder to backup folder.
 
 # 4: Releases
-[Click here for the release note in details](/Release-Note)
+[Click here for the release note in details](/weisong0908/document-controller/wiki/Release-Note)
 
 |Version Number|Release Number|Release Date|Remarks|
 |:-|:-|:-|:-|
